@@ -1,0 +1,10 @@
+How UserInputValidator works
+
+UserInputValidator checks a list of strings and finds the ones that are positive whole numbers.
+
+- validate_positive_integers(values) goes through each string, removes extra spaces,
+  and keeps it only if it contains only digits and is bigger than 0.
+  It returns these values as a new list of integers.
+- display_message() runs after validation and prints how many positive integers were found.
+- The name and the last valid numbers are stored in protected attributes (_name, _valid_numbers)
+  and can be read through the name and valid_numbers properties.
